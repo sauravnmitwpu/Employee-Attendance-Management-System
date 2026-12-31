@@ -1,0 +1,6 @@
+{
+  "name": "Employee Attendance Management System",
+  "description": "Enterprise full-stack MERN Attendance and Leave Management System with role-based access, attendance tracking, leave requests, and reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

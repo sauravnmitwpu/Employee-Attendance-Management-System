@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: chronicle-attendance-mern
+    runtime: docker
+    plan: starter
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 3000
+      - key: MONGODB_URI
+        sync: false # Set to your MongoDB Atlas SRV connection string
+      - key: JWT_SECRET
+        generateValue: true
+      - key: GEMINI_API_KEY
+        sync: false # Set in Render dashboard secrets
